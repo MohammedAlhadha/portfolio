@@ -1,0 +1,145 @@
+[
+  {
+    "year": 1,
+    "overall": "",
+    "modules": [
+      [
+        "Software Development 1",
+        "C-"
+      ],
+      [
+        "Discrete Mathematics 1",
+        "B-"
+      ],
+      [
+        "Visual Design and User Experience",
+        "B+"
+      ],
+      [
+        "Critical Skills Development",
+        "C+"
+      ],
+      [
+        "Computer Architecture",
+        "B-"
+      ],
+      [
+        "Business & Information Systems",
+        "C+"
+      ],
+      [
+        "Software Development 2",
+        "C+"
+      ],
+      [
+        "Systems Analysis",
+        "C+"
+      ],
+      [
+        "Database Fundamentals",
+        "B"
+      ],
+      [
+        "Statistics",
+        "B"
+      ],
+      [
+        "Operating Systems Fundamentals",
+        "B"
+      ],
+      [
+        "Social Media Communications",
+        "B"
+      ]
+    ]
+  },
+  {
+    "year": 2,
+    "overall": "2.65",
+    "modules": [
+      [
+        "IT Scripting & Automation",
+        "B-"
+      ],
+      [
+        "Software Quality Assurance and Testing",
+        "B"
+      ],
+      [
+        "Advanced Database Technologies",
+        "C+"
+      ],
+      [
+        "Network Fundamentals",
+        "B"
+      ],
+      [
+        "Client-Side Web Development",
+        "B-"
+      ],
+      [
+        "Discrete Mathematics 2",
+        "B"
+      ],
+      [
+        "IT Service Management",
+        "C"
+      ],
+      [
+        "Project",
+        "C"
+      ],
+      [
+        "Data Administration and Analysis",
+        "B"
+      ],
+      [
+        "Routing & Switching Essentials",
+        "B-"
+      ],
+      [
+        "Information Security",
+        "C"
+      ],
+      [
+        "Management Science",
+        "B"
+      ]
+    ]
+  },
+  {
+    "year": 3,
+    "overall": "3.2",
+    "modules": [
+      [
+        "Public Cloud Architecting",
+        "A3"
+      ],
+      [
+        "Digital Transformation",
+        "A3"
+      ],
+      [
+        "Big Data Technologies",
+        "B3"
+      ],
+      [
+        "Operating System",
+        "C1"
+      ],
+      [
+        "Work Placement",
+        "Ps"
+      ],
+      [
+        "Advanced Routing & Switching",
+        "B2"
+      ]
+    ]
+  },
+  {
+    "year": 4,
+    "overall": "",
+    "modules": []
+  }
+]

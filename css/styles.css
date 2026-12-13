@@ -1,0 +1,138 @@
+
+html {
+  scroll-padding-top: 80px;
+}
+
+section {
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+h2 {
+  margin-bottom: 1.25rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+#home h2 {
+  font-size: 1.4rem;
+  color: var(--bs-primary-text-emphasis);
+}
+
+#home img {
+  width: min(245px, 95%);
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 32%;
+  background: #193650;
+}
+
+.card > i {
+  font-size: 1.5rem;
+  color: var(--bs-primary-text-emphasis);
+  margin-bottom: 0.5rem;
+}
+
+.navbar .nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+#menu.show {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.btn,
+.form-control {
+  min-height: 44px;
+}
+
+/* Keep buttons legible against a dark background. */
+[data-bs-theme="dark"] .btn-outline-primary {
+  --bs-btn-color: #9ec5fe;
+  --bs-btn-border-color: #9ec5fe;
+}
+
+@media (max-width: 767px) {
+  #filters {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  #filters .btn {
+    margin: 0;
+    border-radius: var(--bs-border-radius);
+  }
+}
+
+/* Personal colours and numbered CV headings */
+:root {
+  --accent: #006c69;
+  --surface: #eff8f8;
+  --bs-body-color: #152e47;
+}
+[data-bs-theme="dark"] {
+  --accent: #73e5d0;
+  --surface: #13293e;
+  --bs-body-bg: #0e1c2b;
+  --bs-body-color: #e6eef7;
+}
+#home {
+  padding-block: clamp(3rem, 7vw, 6rem);
+  background-color: var(--surface);
+  background-image: radial-gradient(circle, rgba(91,147,157,.19) 1px, transparent 1px);
+  background-size: 21px 21px;
+}
+h1 {
+  font-size: clamp(2.2rem, 4.6vw, 4.7rem);
+  font-weight: 750;
+  letter-spacing: -.045em;
+}
+#home h2, .navbar-brand, .navbar .nav-link.active, .card > i, section a:not(.btn) {
+  color: var(--accent);
+}
+.navbar-brand { font-weight: 750; }
+.navbar .nav-link.active { text-underline-offset: .4rem; }
+#home img {
+  border: 5px solid var(--bs-body-bg);
+  outline: 2px solid var(--accent);
+  margin-bottom: 1rem;
+}
+section:not(#home) h2 {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  font-weight: 700;
+}
+.section-number {
+  color: var(--accent);
+  font: 600 1rem monospace;
+  border-right: 2px solid;
+  padding-right: .8rem;
+}
+#education, #experience, #awards, #interests {
+  background: var(--surface);
+}
+.card {
+  border-top: 3px solid var(--accent);
+  border-radius: .75rem;
+}
+.btn-primary, .btn-outline-primary.active {
+  background: #006c69;
+  border-color: #006c69;
+  color: white;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--accent);
+  --bs-btn-border-color: var(--accent);
+}
+.btn-primary:hover, .btn-outline-primary:hover {
+  background: #00524f;
+  border-color: #00524f;
+  color: white;
+}
+#filters { gap: .5rem; }
+#filters .btn { border-radius: 2rem; margin: 0; }

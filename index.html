@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="assets/images/profile.svg" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mohammed Alhadha | Cloud Computing</title>
+    <!-- Bootstrap CSS -->
+    <link
+      crossorigin="anonymous"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- Bootstrap JavaScript followed by my own script -->
+    <script
+      crossorigin="anonymous"
+      defer=""
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script defer src="js/filePreview.js"></script>
+    <script defer src="js/myScripts.js"></script>
+  </head>
+  <body>
+    <a class="visually-hidden-focusable" href="#main">Skip to content</a>
+    <!-- Navigation - Bootstrap navbar -->
+    <nav
+      id="nav"
+      class="navbar navbar-expand-xl sticky-top bg-body border-bottom"
+    >
+      <div class="container gap-2">
+        <a class="navbar-brand" href="#home"
+          ><i aria-hidden="true" class="bi bi-cloud"></i> MA</a
+        ><button class="btn order-xl-last" id="theme"></button
+        ><button
+          class="navbar-toggler"
+          aria-label="Menu"
+          aria-expanded="false"
+          aria-controls="menu"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Collapsible menu -->
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav mx-auto">
+            <a class="nav-link" href="#home">Home</a
+            ><a class="nav-link" href="#about">About me</a
+            ><a class="nav-link" href="#education">Education</a
+            ><a class="nav-link" href="#projects">Projects</a
+            ><a class="nav-link" href="#placement">Placement</a
+            ><a class="nav-link" href="#experience">Work</a
+            ><a class="nav-link" href="#skills">Skills</a
+            ><a class="nav-link" href="#awards">Awards</a
+            ><a class="nav-link" href="#contact">Contact me</a
+            ><a class="nav-link" href="#interests">Interests</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main id="main">
+      <!-- Home -->
+      <section id="home">
+        <div class="container">
+          <!-- Bootstrap grid - stack the two columns on small screens -->
+          <div class="row align-items-center gy-4">
+            <div class="col-md-7">
+              <div class="text-body-secondary mb-2">
+                <i aria-hidden="true" class="bi bi-geo-alt"></i>
+                Dublin, Ireland
+              </div>
+              <h1>Mohammed Alhadha</h1>
+              <h2>Cloud Computing Student</h2>
+              <p class="lead">
+                I study at TU Dublin and work with Azure, AWS and Linux. I'm
+                looking for a graduate role in cloud infrastructure, networking
+                or cybersecurity.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-primary" href="#projects">View Projects </a
+                ><button
+                  class="btn btn-outline-primary"
+                  data-bs-toggle="modal"
+                  data-bs-target="#contactModal"
+                >
+                  <i aria-hidden="true" class="bi bi-envelope"></i>
+                  Contact me
+                </button>
+              </div>
+              <div class="d-flex gap-4 mt-4 flex-wrap">
+                <a
+                  class="social"
+                  aria-label="Mohammed Alhadha . LinkedIn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href="https://www.linkedin.com/in/mohammedalhadha"
+                  ><i aria-hidden="true" class="bi bi-linkedin"></i> LinkedIn</a
+                >
+              </div>
+            </div>
+            <div class="col-md-5 text-center">
+              <img
+                class="img-fluid rounded-circle"
+                src="assets/images/profile.jpg"
+                alt="Mohammed Alhadha"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About me -->
+      <section id="about">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">01</span>About me</h2>
+          <i aria-hidden="true" class="bi bi-mortarboard"></i>
+          I’m studying for a BSc in Cloud Computing at TU Dublin. During my
+          on-campus internship I administered Azure services and completed AWS
+          training. I especially enjoyed getting Linux and Windows machines
+          talking to each other.
+          <p class="mt-3">
+            <i aria-hidden="true" class="bi bi-people"></i>
+            Working on AI challenges taught me to explain my reasoning clearly
+            to teammates across different disciplines. I want to bring that
+            approach to solving network problems in a graduate role.
+          </p>
+        </div>
+      </section>
+      <!-- Education -->
+      <section id="education">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">02</span>Education</h2>
+          <h3>Technological University Dublin . Tallaght</h3>
+          <p>
+            BSc in Cloud Computing . Level 8 . 2023-2027 . Expected graduation
+            2027
+          </p>
+          <!-- Bootstrap accordion - module tables loaded from education.json -->
+          <div class="accordion" id="years"></div>
+        </div>
+      </section>
+      <!-- Projects -->
+      <section id="projects">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">03</span>Projects</h2>
+          <!-- Bootstrap button group - filter projects -->
+          <div
+            class="btn-group flex-wrap"
+            id="filters"
+            role="group"
+            aria-label="Projects"
+          >
+            <button class="btn btn-outline-primary" data-filter="all">
+              All Projects</button
+            ><button class="btn btn-outline-primary" data-filter="cloud">
+              Cloud Computing</button
+            ><button class="btn btn-outline-primary" data-filter="ai">
+              Artificial Intelligence</button
+            ><button class="btn btn-outline-primary" data-filter="web">
+              Web Development</button
+            ><button class="btn btn-outline-primary" data-filter="network">
+              Networking
+            </button>
+          </div>
+          <p class="my-3" role="status" id="count"></p>
+          <!-- Bootstrap cards generated from projects.json -->
+          <div class="row g-3" id="cards"></div>
+        </div>
+      </section>
+      <!-- Placement - Bootstrap cards -->
+      <section id="placement">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">04</span>Placement</h2>
+          <h3>Cloud Computing Intern</h3>
+          <p>Dublin, Ireland . January 2026 - June 2026</p>
+          <div class="row g-3">
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-cloud"></i>
+                <h3>Cloud administration</h3>
+                I practised Microsoft Azure administration and studied AI
+                through AWS Academy and AWS Cloud Quest.
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-pc-display"></i>
+                <h3>Private cloud</h3>
+                I networked Ubuntu and Windows virtual machines and used SSH for
+                remote administration.
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-people"></i>
+                <h3>AI and teamwork</h3>
+                I solved problems with teams in AI challenges and explained our
+                implementation proposal to Applegreen representatives.
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Work experience -->
+      <section id="experience">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">05</span>Work experience</h2>
+          <div class="row g-3">
+            <article class="col-md-6 col-lg-6">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-shop"></i>
+                <h3>Centra Kingswood</h3>
+                Retail Worker . September 2024 - Present
+                <hr />
+                I help customers, organise stock and share responsibility for
+                keeping the shop presentable with my team.
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-6">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-box"></i>
+                <h3>Safco Fine Food Ltd</h3>
+                Packing Assistant . June 2022 - July 2022
+                <hr />
+                I checked product quality and packed items accurately while
+                keeping up with daily work.
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Skills - Bootstrap badges -->
+      <section id="skills">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">06</span>Technical skills</h2>
+          <div class="row g-3">
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-code-slash"></i>
+                <h3>Programming</h3>
+                <div>
+                  <span class="badge text-bg-secondary me-1 mb-1">Python</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >JavaScript</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">HTML5</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">CSS</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >Bootstrap</span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-layers"></i>
+                <h3>Frameworks and libraries</h3>
+                <div>
+                  <span class="badge text-bg-secondary me-1 mb-1">React</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >SvelteKit</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">Node.js</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >Express.js</span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-database"></i>
+                <h3>Databases</h3>
+                <div>
+                  <span class="badge text-bg-secondary me-1 mb-1">SQL</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">Oracle</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >Supabase</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >Database Design</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">ERD</span>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-cloud"></i>
+                <h3>Cloud and DevOps</h3>
+                <div>
+                  <span class="badge text-bg-secondary me-1 mb-1"
+                    >Microsoft Azure</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">AWS EC2</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">AWS S3</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">AWS VPC</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">AWS IAM</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">AWS ELB</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >CloudWatch</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">Docker</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >GitLab CI/CD</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">Linux</span>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-diagram-3"></i>
+                <h3>Networking</h3>
+                <div>
+                  <span class="badge text-bg-secondary me-1 mb-1"
+                    >IP Addressing</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >Subnetting</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">VLANs</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">RIP</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">OSPF</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >Cisco IOS</span
+                  ><span class="badge text-bg-secondary me-1 mb-1"
+                    >Packet Tracer</span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-bar-chart"></i>
+                <h3>Data analysis</h3>
+                <div>
+                  <span class="badge text-bg-secondary me-1 mb-1">Excel</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">Tableau</span
+                  ><span class="badge text-bg-secondary me-1 mb-1">Python</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Achievements -->
+      <section id="awards">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">07</span>Achievements and training</h2>
+          <div class="row g-3">
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-award"></i>
+                <h3>Training badges</h3>
+                AWS Generative AI Foundations<br />AWS Generative AI
+                Practitioner
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-patch-check"></i>
+                <h3>Training badges</h3>
+                Microsoft Azure . Red Hat<br />IBM Working in a Digital World:
+                Professional Skills
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-trophy"></i>
+                <h3>AI challenges</h3>
+                International AI Challenge . Winning team<br />University of
+                Galway . Participant
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Contact -->
+      <section id="contact">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">08</span>Contact me</h2>
+          <div class="row gy-4">
+            <div class="col-lg-5">
+              Mohammed Alhadha<br />Dublin, Ireland
+              <p>
+                <a href="mailto:Malhadha24@gmail.com">Malhadha24@gmail.com</a>
+              </p>
+              <div class="phone"></div>
+              <a
+                class="social"
+                aria-label="Mohammed Alhadha . LinkedIn"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.linkedin.com/in/mohammedalhadha"
+                ><i aria-hidden="true" class="bi bi-linkedin"></i> LinkedIn</a
+              >
+              <p class="mt-4">
+                <button
+                  class="btn btn-outline-primary"
+                  data-bs-toggle="modal"
+                  data-bs-target="#contactModal"
+                >
+                  <i aria-hidden="true" class="bi bi-envelope"></i>
+                  Contact me
+                </button>
+              </p>
+            </div>
+            <!-- Bootstrap contact form and validation feedback -->
+            <form class="col-lg-7" novalidate>
+              <div class="mb-3">
+                <label class="form-label" for="full">Full name</label
+                ><input
+                  type="text"
+                  required
+                  class="form-control"
+                  id="full"
+                  aria-describedby="fullError"
+                />
+                <div class="invalid-feedback" id="fullError">
+                  Enter your name.
+                </div>
+                <div class="valid-feedback">Valid</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="email">Email address</label
+                ><input
+                  type="email"
+                  required
+                  class="form-control"
+                  id="email"
+                  aria-describedby="emailError"
+                />
+                <div class="invalid-feedback" id="emailError">
+                  Enter a valid email address.
+                </div>
+                <div class="valid-feedback">Valid</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="subject">Subject</label
+                ><input
+                  type="text"
+                  required
+                  class="form-control"
+                  id="subject"
+                  aria-describedby="subjectError"
+                />
+                <div class="invalid-feedback" id="subjectError">
+                  Enter a subject.
+                </div>
+                <div class="valid-feedback">Valid</div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="message">Message</label
+                ><textarea
+                  rows="4"
+                  minlength="10"
+                  required
+                  class="form-control"
+                  id="message"
+                  aria-describedby="messageError"
+                ></textarea>
+                <div class="invalid-feedback" id="messageError">
+                  Write at least 10 characters.
+                </div>
+                <div class="valid-feedback">Valid</div>
+              </div>
+              <button class="btn btn-primary">Create email draft</button>
+              <div role="status" hidden class="alert alert-info mt-3">
+                Send the draft in your email app. If it didn't open, copy your
+                message and email me directly. Nothing was sent here.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- Interests -->
+      <section id="interests">
+        <div class="container">
+          <h2><span class="section-number" aria-hidden="true">09</span>Hobbies and interests</h2>
+          <div class="row g-3">
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-activity"></i>
+                <h3>Martial arts</h3>
+                I trained in MMA from 2018 to 2024 and spent a year learning
+                karate.
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-heart"></i>
+                <h3>Community</h3>
+                I attended summer camp in Germany in 2018 and helped raise funds
+                at school for cancer charities.
+              </div>
+            </article>
+            <article class="col-md-6 col-lg-4">
+              <div class="card h-100 p-4">
+                <i aria-hidden="true" class="bi bi-stars"></i>
+                <h3>Personal development</h3>
+                I enjoy exploring new technology and learning how AI can help
+                with everyday problems.
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="container d-flex gap-4 py-4 flex-wrap">
+      © 2026 Mohammed Alhadha<a class="nav-link" href="#home">Home</a
+      ><a class="nav-link" href="#projects">Projects</a
+      ><a class="nav-link" href="#contact">Contact me</a
+      ><a
+        class="social"
+        aria-label="Mohammed Alhadha . LinkedIn"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://www.linkedin.com/in/mohammedalhadha"
+        ><i aria-hidden="true" class="bi bi-linkedin"></i> LinkedIn</a
+      >
+    </footer>
+    <!-- Bootstrap contact modal -->
+    <div
+      class="modal fade"
+      id="contactModal"
+      tabindex="-1"
+      aria-labelledby="contactTitle"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="fs-4 mb-0" id="contactTitle">Contact me</h2>
+            <button
+              class="btn-close"
+              aria-label="Close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            Mohammed Alhadha<br />Dublin, Ireland
+            <p>
+              <a href="mailto:Malhadha24@gmail.com">Malhadha24@gmail.com</a>
+            </p>
+            <div class="phone"></div>
+            <a
+              class="social"
+              aria-label="Mohammed Alhadha . LinkedIn"
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://www.linkedin.com/in/mohammedalhadha"
+              ><i aria-hidden="true" class="bi bi-linkedin"></i> LinkedIn</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Bootstrap project modal -->
+    <div
+      class="modal fade"
+      id="projectModal"
+      tabindex="-1"
+      aria-labelledby="projectTitle"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="fs-4 mb-0" id="projectTitle"></h2>
+            <button
+              class="btn-close"
+              aria-label="Close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

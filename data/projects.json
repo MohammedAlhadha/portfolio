@@ -1,0 +1,88 @@
+[
+  {
+    "title": "Evaluating Automated Security for Cloud Infrastructure",
+    "icon": "shield-check",
+    "categories": [
+      "cloud"
+    ],
+    "technologies": [
+      "AWS",
+      "Terraform",
+      "Checkov",
+      "Linux",
+      "Keycloak",
+      "PostgreSQL",
+      "AWS Config",
+      "AWS Systems Manager"
+    ],
+    "summary": "Final year project . Ongoing. I'm designing and building secure AWS infrastructure for a fictional medical supplies company.",
+    "detail": "I use Terraform to define the infrastructure as code and Checkov to scan its configuration. My work covers automated compliance monitoring, patch management, access control and automated remediation. I’m comparing automated security with manual approaches to assess effectiveness, response time and operational cost."
+  },
+  {
+    "title": "Trolley Management System",
+    "icon": "cart3",
+    "categories": [
+      "web"
+    ],
+    "technologies": [
+      "SvelteKit",
+      "Supabase",
+      "Linux"
+    ],
+    "summary": "Year 2 . I built a web app to track active, lost, stolen and broken trolleys in real time.",
+    "detail": "I connected a responsive SvelteKit interface to Supabase so status changes were saved and visible immediately. I tested the application on Linux with a focus on data integrity."
+  },
+  {
+    "title": "Applegreen AI Project",
+    "icon": "lightbulb",
+    "categories": [
+      "ai"
+    ],
+    "technologies": [
+      "AI"
+    ],
+    "summary": "My team explored how Applegreen could use AI to improve day-to-day operations.",
+    "detail": "We evaluated business use cases, proposed an implementation strategy and presented it in person to Applegreen representatives."
+  },
+  {
+    "title": "University of Galway AI Challenge",
+    "icon": "cpu",
+    "categories": [
+      "ai",
+      "cloud"
+    ],
+    "technologies": [
+      "AWS",
+      "AI"
+    ],
+    "summary": "I used AWS AI tools to solve technical problems against the clock.",
+    "detail": "I worked alongside master's and doctoral students in a competitive setting at the University of Galway."
+  },
+  {
+    "title": "Virtualisation and Private Cloud",
+    "icon": "hdd-network",
+    "categories": [
+      "cloud",
+      "network"
+    ],
+    "technologies": [
+      "Ubuntu",
+      "Windows",
+      "SSH"
+    ],
+    "summary": "I built a private network of Ubuntu and Windows virtual machines.",
+    "detail": "I configured the machines to communicate with one another and practised remote administration using SSH."
+  },
+  {
+    "title": "International AI Challenge",
+    "icon": "globe2",
+    "categories": [
+      "ai"
+    ],
+    "technologies": [
+      "AI"
+    ],
+    "summary": "Our international team won the challenge with an AI system for a real-world problem.",
+    "detail": "We adapted how we explained technical decisions to work across languages and different communication styles."
+  }
+]
